@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nathene's Portfolio</title>
+  <meta name="description" content="Personal portfolio website showcasing projects, skills and contact information." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --muted:#9aa7bd;
+      --accent:#7c3aed; /* purple */
+      --glass: rgba(255,255,255,0.03);
+      --radius:16px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    body{background:linear-gradient(180deg,var(--bg),#071022);color:#e6eef8;padding:32px}
+
+    .container{max-width:1100px;margin:0 auto}
+
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .logo{width:56px;height:56px;background:linear-gradient(135deg,var(--accent),#06b6d4);border-radius:12px;display:grid;place-items:center;font-weight:800}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+    nav a:hover{color:#fff}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin-bottom:36px}
+    .card{background:linear-gradient(180deg,var(--card),#071022);padding:28px;border-radius:var(--radius);box-shadow:0 6px 30px rgba(2,6,23,0.6);}
+    h1{font-size:28px;margin:0 0 8px}
+    p.lead{color:var(--muted);margin:0 0 16px}
+    .cta{display:flex;gap:12px;margin-top:12px}
+    .btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#06b6d4);color:#051023}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .profile{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+    .avatar{width:160px;height:160px;border-radius:20px;background:linear-gradient(135deg,#111827,#0b1220);display:grid;place-items:center;font-size:42px;font-weight:800}
+    .socials{display:flex;gap:10px}
+    .chip{background:var(--glass);padding:6px 10px;border-radius:12px;color:var(--muted);font-size:13px}
+
+    section{margin-bottom:28px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .project{padding:16px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border:1px solid rgba(255,255,255,0.03)}
+    .project h3{margin:0 0 6px;font-size:16px}
+    .project p{margin:0;color:var(--muted);font-size:13px}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+    footer{color:var(--muted);font-size:13px;text-align:center;padding-top:8px}
+
+    /* responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:520px){
+      .grid{grid-template-columns:1fr}
+      nav{display:none}
+    }
+
+    /* small utility */
+    .muted{color:var(--muted)}
+    a.inline{color:var(--accent);text-decoration:none}
+    .project-links{margin-top:10px;display:flex;gap:8px}
+    .small{font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">N</div>
+        <div>
+          <div style="font-weight:700">Nathene</div>
+          <div class="muted small">Frontend / Backend / Designer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <!--<a href="#projects">Projects</a>-->
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="card">
+          <h1>Hi — I’m Nathene Hirwa</h1>
+          <p class="lead">I build delightful web experiences and tools. I focus on clean UI, great performance and maintainable code.</p>
+          <div class="cta">
+           <!-- <a class="btn btn-primary" href="#projects">View Projects</a>-->
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+
+          <!--<div style="margin-top:18px">
+            <h4 class="small">Featured project</h4>
+            <div class="project" style="margin-top:8px">
+              <h3>Project One</h3>
+              <p class="small muted">A short description of the project. Tech: React · Node · PostgreSQL</p>
+              <div class="project-links">
+                <a class="chip" href="#">Live</a>
+                <a class="chip" href="#">Source</a>
+              </div>
+            </div>
+          </div>-->
+        </div>
+
+        <aside class="card profile">
+          <div class="avatar">YN</div>
+          <div style="font-weight:700">Your Name</div>
+          <div class="muted small">Kigali, Rwanda · Open to work</div>
+          <div class="socials" style="margin-top:8px">
+            <a class="chip" href="#">GitHub</a>
+            <a class="chip" href="#">LinkedIn</a>
+            <a class="chip" href="#">Twitter</a>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="card">
+          <h2>About</h2>
+          <p class="muted">I’m a software developer who enjoys building production-ready web apps, APIs and small delightful tools. I care about accessibility, good UX and simplicity. When I’m not coding I like music and hiking.</p>
+        </div>
+      </section>
+
+     <!-- <section id="projects">
+        <h2 style="margin-bottom:12px">Projects</h2>
+        <div class="grid">
+          <div class="project">
+            <h3>Project One</h3>
+            <p class="muted small">Description, key features, and the stack used.</p>
+          </div>
+          <div class="project">
+            <h3>Project Two</h3>
+            <p class="muted small">Description, key features, and the stack used.</p>
+          </div>
+          <div class="project">
+            <h3>Project Three</h3>
+            <p class="muted small">Description, key features, and the stack used.</p>
+          </div>
+          <div class="project">
+            <h3>Project Four</h3>
+            <p class="muted small">Description, key features, and the stack used.</p>
+          </div>
+          <div class="project">
+            <h3>Project Five</h3>
+            <p class="muted small">Description, key features, and the stack used.</p>
+          </div>
+          <div class="project">
+            <h3>Project Six</h3>
+            <p class="muted small">Description, key features, and the stack used.</p>
+          </div>
+        </div>
+      </section>-->
+
+      <section id="skills">
+        <div class="card">
+          <h2>Skills</h2>
+          <div class="skills" style="margin-top:8px">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">React</span>
+            <span class="skill">Node.js</span>
+            <span class="skill">C#</span>
+            <span class="skill">SQL</span>
+            <span class="skill">Docker</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="card">
+          <h2>Contact</h2>
+          <p class="muted">Want to work together or ask about a project? Send an email to <a class="inline" href="mailto:your.email@example.com">your.email@example.com</a> or connect on LinkedIn.</p>
+          <form style="margin-top:12px;display:flex;flex-direction:column;gap:8px;max-width:520px">
+            <input name="name" placeholder="Your name" style="padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" />
+            <input name="email" placeholder="Your email" style="padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" />
+            <textarea name="message" rows="4" placeholder="Message" style="padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+            <div style="display:flex;gap:10px">
+              <button class="btn btn-primary" type="button">Send</button>
+              <button class="btn btn-ghost" type="reset">Clear</button>
+            </div>
+            <!--<p class="small muted">Tip: connect the form to Formspree, Netlify Forms or your own endpoint to receive messages.</p>-->
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © Nathene 
+    </footer>
+  </div>
+</body>
+</html>
